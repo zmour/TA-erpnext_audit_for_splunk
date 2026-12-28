@@ -2,7 +2,7 @@
     "openapi": "3.0.0",
     "info": {
         "title": "TA-erpnext_audit_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "ERPNext and Frappe Audit Add-on for Splunk",
         "contact": {
             "name": "Ali Zemour",
